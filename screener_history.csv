@@ -819,3 +819,8 @@ Rank,Run_Date,Symbol,Name,Score,RSI,MACD_Signal,Above_50SMA,Price
 3,2026-11-28,HON,Honeywell International Inc.,5.5,59.1,Bullish,Yes,228.48
 4,2026-11-28,FTNT,"Fortinet, Inc.",5.5,49.7,Bullish,No,139.48
 5,2026-11-28,HD,"Home Depot, Inc. (The)",5.5,68.9,Bullish,Yes,362.15
+1,2026-12-01,HD,"Home Depot, Inc. (The)",6.5,61.9,Bullish,Yes,355.29
+2,2026-12-01,AAPL,Apple Inc.,5.5,55.3,Bullish,Yes,354.0
+3,2026-12-01,NFLX,"Netflix, Inc.",5.5,46.9,Bullish,No,61.58
+4,2026-12-01,FTNT,"Fortinet, Inc.",5.5,53.9,Bullish,No,144.42
+5,2026-12-01,HON,Honeywell International Inc.,5.5,58.7,Bullish,Yes,228.18
