@@ -824,3 +824,8 @@ Rank,Run_Date,Symbol,Name,Score,RSI,MACD_Signal,Above_50SMA,Price
 3,2026-12-01,NFLX,"Netflix, Inc.",5.5,46.9,Bullish,No,61.58
 4,2026-12-01,FTNT,"Fortinet, Inc.",5.5,53.9,Bullish,No,144.42
 5,2026-12-01,HON,Honeywell International Inc.,5.5,58.7,Bullish,Yes,228.18
+1,2026-12-02,CVX,Chevron Corporation,7.0,55.5,Bullish,Yes,217.03
+2,2026-12-02,MRK,"Merck & Company, Inc.",7.0,53.1,Bullish,Yes,144.57
+3,2026-12-02,V,Visa Inc.,6.5,62.1,Bullish,Yes,431.88
+4,2026-12-02,PANW,"Palo Alto Networks, Inc.",6.5,62.5,Bullish,Yes,396.94
+5,2026-12-02,MA,Mastercard Incorporated,6.5,64.2,Bullish,Yes,673.73
