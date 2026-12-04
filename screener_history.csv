@@ -834,3 +834,8 @@ Rank,Run_Date,Symbol,Name,Score,RSI,MACD_Signal,Above_50SMA,Price
 3,2026-12-03,TXN,Texas Instruments Incorporated,6.5,52.5,Bullish,Yes,294.63
 4,2026-12-03,AVGO,Broadcom Inc.,6.5,54.4,Bullish,Yes,344.08
 5,2026-12-03,XOM,ExxonMobil Holdings Corporation,6.0,43.4,Bullish,No,161.36
+1,2026-12-04,V,Visa Inc.,6.5,60.2,Bullish,Yes,430.33
+2,2026-12-04,MA,Mastercard Incorporated,6.5,60.5,Bullish,Yes,666.83
+3,2026-12-04,TXN,Texas Instruments Incorporated,6.5,52.5,Bullish,Yes,294.63
+4,2026-12-04,AVGO,Broadcom Inc.,6.5,54.4,Bullish,Yes,344.08
+5,2026-12-04,XOM,ExxonMobil Holdings Corporation,6.0,43.4,Bullish,No,161.37
