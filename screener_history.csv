@@ -839,3 +839,8 @@ Rank,Run_Date,Symbol,Name,Score,RSI,MACD_Signal,Above_50SMA,Price
 3,2026-12-04,TXN,Texas Instruments Incorporated,6.5,52.5,Bullish,Yes,294.63
 4,2026-12-04,AVGO,Broadcom Inc.,6.5,54.4,Bullish,Yes,344.08
 5,2026-12-04,XOM,ExxonMobil Holdings Corporation,6.0,43.4,Bullish,No,161.37
+1,2026-12-05,MRK,"Merck & Company, Inc.",7.5,53.5,Bullish,Yes,144.56
+2,2026-12-05,MA,Mastercard Incorporated,6.5,61.0,Bullish,Yes,668.06
+3,2026-12-05,FTNT,"Fortinet, Inc.",6.0,73.2,Bullish,Yes,178.25
+4,2026-12-05,PANW,"Palo Alto Networks, Inc.",6.0,74.6,Bullish,Yes,466.61
+5,2026-12-05,UNH,UnitedHealth Group Incorporated,6.0,44.8,Bullish,No,362.16
