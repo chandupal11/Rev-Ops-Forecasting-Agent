@@ -844,3 +844,8 @@ Rank,Run_Date,Symbol,Name,Score,RSI,MACD_Signal,Above_50SMA,Price
 3,2026-12-05,FTNT,"Fortinet, Inc.",6.0,73.2,Bullish,Yes,178.25
 4,2026-12-05,PANW,"Palo Alto Networks, Inc.",6.0,74.6,Bullish,Yes,466.61
 5,2026-12-05,UNH,UnitedHealth Group Incorporated,6.0,44.8,Bullish,No,362.16
+1,2026-12-08,FTNT,"Fortinet, Inc.",7.0,64.3,Bullish,Yes,168.39
+2,2026-12-08,HON,Honeywell International Inc.,6.0,56.4,Bullish,Yes,230.25
+3,2026-12-08,MA,Mastercard Incorporated,6.0,63.5,Bullish,Yes,674.55
+4,2026-12-08,UNH,UnitedHealth Group Incorporated,5.5,44.2,Bullish,No,358.6
+5,2026-12-08,TSLA,"Tesla, Inc.",5.25,43.1,Bullish,No,368.12
