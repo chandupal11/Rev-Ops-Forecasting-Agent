@@ -864,3 +864,8 @@ Rank,Run_Date,Symbol,Name,Score,RSI,MACD_Signal,Above_50SMA,Price
 3,2026-12-11,V,Visa Inc.,6.0,56.7,Bullish,Yes,430.51
 4,2026-12-11,PANW,"Palo Alto Networks, Inc.",6.0,61.6,Bullish,Yes,439.12
 5,2026-12-11,AMAT,"Applied Materials, Inc.",5.5,38.2,Bullish,No,296.9
+1,2026-12-12,FTNT,"Fortinet, Inc.",6.5,61.7,Bullish,Yes,173.11
+2,2026-12-12,PANW,"Palo Alto Networks, Inc.",6.0,61.8,Bullish,Yes,439.82
+3,2026-12-12,SNPS,"Synopsys, Inc.",5.5,50.2,Bullish,No,435.0
+4,2026-12-12,AVGO,Broadcom Inc.,5.5,57.4,Bullish,Yes,350.8
+5,2026-12-12,MRK,"Merck & Company, Inc.",5.5,43.3,Bullish,No,139.17
