@@ -869,3 +869,8 @@ Rank,Run_Date,Symbol,Name,Score,RSI,MACD_Signal,Above_50SMA,Price
 3,2026-12-12,SNPS,"Synopsys, Inc.",5.5,50.2,Bullish,No,435.0
 4,2026-12-12,AVGO,Broadcom Inc.,5.5,57.4,Bullish,Yes,350.8
 5,2026-12-12,MRK,"Merck & Company, Inc.",5.5,43.3,Bullish,No,139.17
+1,2026-12-15,AVGO,Broadcom Inc.,7.0,57.7,Bullish,Yes,352.59
+2,2026-12-15,SNPS,"Synopsys, Inc.",6.0,51.5,Bullish,No,441.14
+3,2026-12-15,FTNT,"Fortinet, Inc.",6.0,59.7,Bullish,Yes,171.27
+4,2026-12-15,PANW,"Palo Alto Networks, Inc.",6.0,60.7,Bullish,Yes,439.55
+5,2026-12-15,NFLX,"Netflix, Inc.",5.75,40.1,Bullish,No,58.06
