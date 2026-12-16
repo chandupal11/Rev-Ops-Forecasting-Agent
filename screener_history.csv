@@ -874,3 +874,8 @@ Rank,Run_Date,Symbol,Name,Score,RSI,MACD_Signal,Above_50SMA,Price
 3,2026-12-15,FTNT,"Fortinet, Inc.",6.0,59.7,Bullish,Yes,171.27
 4,2026-12-15,PANW,"Palo Alto Networks, Inc.",6.0,60.7,Bullish,Yes,439.55
 5,2026-12-15,NFLX,"Netflix, Inc.",5.75,40.1,Bullish,No,58.06
+1,2026-12-16,NFLX,"Netflix, Inc.",5.0,44.0,Bullish,No,
+2,2026-12-16,SNPS,"Synopsys, Inc.",5.0,55.1,Bullish,No,
+3,2026-12-16,AVGO,Broadcom Inc.,5.0,56.4,Bullish,No,
+4,2026-12-16,PANW,"Palo Alto Networks, Inc.",4.5,58.5,Bullish,No,
+5,2026-12-16,FTNT,"Fortinet, Inc.",4.5,58.2,Bullish,No,
