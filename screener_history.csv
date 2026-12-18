@@ -884,3 +884,8 @@ Rank,Run_Date,Symbol,Name,Score,RSI,MACD_Signal,Above_50SMA,Price
 3,2026-12-17,AVGO,Broadcom Inc.,4.5,57.0,Bullish,No,
 4,2026-12-17,FTNT,"Fortinet, Inc.",4.5,59.9,Bullish,No,
 5,2026-12-17,CDNS,"Cadence Design Systems, Inc.",4.0,47.1,Bullish,No,
+1,2026-12-18,QCOM,QUALCOMM Incorporated,7.0,53.7,Bullish,Yes,168.01
+2,2026-12-18,TXN,Texas Instruments Incorporated,7.0,53.7,Bullish,Yes,290.88
+3,2026-12-18,META,"Meta Platforms, Inc.",6.5,63.5,Bullish,Yes,703.8
+4,2026-12-18,AMD,"Advanced Micro Devices, Inc.",6.5,56.9,Bullish,Yes,507.18
+5,2026-12-18,MU,"Micron Technology, Inc.",6.5,60.2,Bullish,Yes,859.81
