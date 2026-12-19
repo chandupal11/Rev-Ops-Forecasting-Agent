@@ -889,3 +889,8 @@ Rank,Run_Date,Symbol,Name,Score,RSI,MACD_Signal,Above_50SMA,Price
 3,2026-12-18,META,"Meta Platforms, Inc.",6.5,63.5,Bullish,Yes,703.8
 4,2026-12-18,AMD,"Advanced Micro Devices, Inc.",6.5,56.9,Bullish,Yes,507.18
 5,2026-12-18,MU,"Micron Technology, Inc.",6.5,60.2,Bullish,Yes,859.81
+1,2026-12-19,QCOM,QUALCOMM Incorporated,7.5,54.2,Bullish,Yes,168.85
+2,2026-12-19,MU,"Micron Technology, Inc.",7.0,54.7,Bullish,Yes,806.37
+3,2026-12-19,AMD,"Advanced Micro Devices, Inc.",7.0,57.6,Bullish,Yes,512.84
+4,2026-12-19,TXN,Texas Instruments Incorporated,7.0,56.6,Bullish,Yes,299.9
+5,2026-12-19,META,"Meta Platforms, Inc.",6.5,65.0,Bullish,Yes,712.46
