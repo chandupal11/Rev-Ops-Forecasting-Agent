@@ -894,3 +894,8 @@ Rank,Run_Date,Symbol,Name,Score,RSI,MACD_Signal,Above_50SMA,Price
 3,2026-12-19,AMD,"Advanced Micro Devices, Inc.",7.0,57.6,Bullish,Yes,512.84
 4,2026-12-19,TXN,Texas Instruments Incorporated,7.0,56.6,Bullish,Yes,299.9
 5,2026-12-19,META,"Meta Platforms, Inc.",6.5,65.0,Bullish,Yes,712.46
+1,2026-12-22,TSLA,"Tesla, Inc.",7.0,54.6,Bullish,Yes,391.54
+2,2026-12-22,MU,"Micron Technology, Inc.",7.0,54.1,Bullish,Yes,800.0
+3,2026-12-22,TXN,Texas Instruments Incorporated,7.0,56.2,Bullish,Yes,299.03
+4,2026-12-22,NFLX,"Netflix, Inc.",7.0,57.2,Bullish,Yes,63.07
+5,2026-12-22,AMD,"Advanced Micro Devices, Inc.",6.5,56.2,Bullish,Yes,504.94
