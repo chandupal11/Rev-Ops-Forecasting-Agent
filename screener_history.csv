@@ -899,3 +899,8 @@ Rank,Run_Date,Symbol,Name,Score,RSI,MACD_Signal,Above_50SMA,Price
 3,2026-12-22,TXN,Texas Instruments Incorporated,7.0,56.2,Bullish,Yes,299.03
 4,2026-12-22,NFLX,"Netflix, Inc.",7.0,57.2,Bullish,Yes,63.07
 5,2026-12-22,AMD,"Advanced Micro Devices, Inc.",6.5,56.2,Bullish,Yes,504.94
+1,2026-12-23,MSFT,Microsoft Corporation,6.0,46.1,Bullish,No,
+2,2026-12-23,BAC,Bank of America Corporation,5.5,47.4,Bullish,No,
+3,2026-12-23,GOOG,Alphabet Inc.,5.0,53.8,Bullish,No,
+4,2026-12-23,NVDA,NVIDIA Corporation,5.0,46.3,Bullish,No,
+5,2026-12-23,TSLA,"Tesla, Inc.",5.0,54.6,Bullish,No,
