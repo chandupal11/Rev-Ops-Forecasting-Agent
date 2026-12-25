@@ -909,3 +909,8 @@ Rank,Run_Date,Symbol,Name,Score,RSI,MACD_Signal,Above_50SMA,Price
 3,2026-12-24,XOM,ExxonMobil Holdings Corporation,5.5,49.8,Bullish,No,
 4,2026-12-24,CVX,Chevron Corporation,5.5,51.9,Bullish,No,
 5,2026-12-24,AVGO,Broadcom Inc.,5.0,64.5,Bullish,No,
+1,2026-12-25,BRK-B,Berkshire Hathaway Inc. New,5.5,62.7,Bullish,No,
+2,2026-12-25,CVX,Chevron Corporation,5.5,52.2,Bullish,No,
+3,2026-12-25,NVDA,NVIDIA Corporation,5.0,46.7,Bullish,No,
+4,2026-12-25,ADBE,Adobe Inc.,5.0,39.1,Bullish,No,
+5,2026-12-25,XOM,ExxonMobil Holdings Corporation,5.0,50.6,Bullish,No,
