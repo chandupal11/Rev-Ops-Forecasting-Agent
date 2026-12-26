@@ -914,3 +914,8 @@ Rank,Run_Date,Symbol,Name,Score,RSI,MACD_Signal,Above_50SMA,Price
 3,2026-12-25,NVDA,NVIDIA Corporation,5.0,46.7,Bullish,No,
 4,2026-12-25,ADBE,Adobe Inc.,5.0,39.1,Bullish,No,
 5,2026-12-25,XOM,ExxonMobil Holdings Corporation,5.0,50.6,Bullish,No,
+1,2026-12-26,AAPL,Apple Inc.,7.5,53.1,Bullish,Yes,345.67
+2,2026-12-26,BRK-B,Berkshire Hathaway Inc. New,7.5,64.2,Bullish,Yes,587.84
+3,2026-12-26,TXN,Texas Instruments Incorporated,7.0,53.9,Bullish,Yes,293.69
+4,2026-12-26,AMZN,"Amazon.com, Inc.",6.5,63.7,Bullish,Yes,274.21
+5,2026-12-26,NFLX,"Netflix, Inc.",6.5,64.2,Bullish,Yes,65.59
