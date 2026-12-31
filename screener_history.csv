@@ -929,3 +929,8 @@ Rank,Run_Date,Symbol,Name,Score,RSI,MACD_Signal,Above_50SMA,Price
 3,2026-12-30,MA,Mastercard Incorporated,5.0,62.8,Bullish,No,
 4,2026-12-30,MSFT,Microsoft Corporation,4.5,48.5,Bullish,No,
 5,2026-12-30,GOOGL,Alphabet Inc.,4.5,53.7,Bullish,No,
+1,2026-12-31,JNJ,Johnson & Johnson,5.5,46.8,Bullish,No,
+2,2026-12-31,NFLX,"Netflix, Inc.",5.0,53.6,Bullish,No,
+3,2026-12-31,AAPL,Apple Inc.,4.5,50.6,Bullish,No,
+4,2026-12-31,MSFT,Microsoft Corporation,4.5,47.6,Bullish,No,
+5,2026-12-31,META,"Meta Platforms, Inc.",4.5,63.1,Bullish,No,
