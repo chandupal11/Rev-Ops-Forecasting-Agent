@@ -934,3 +934,8 @@ Rank,Run_Date,Symbol,Name,Score,RSI,MACD_Signal,Above_50SMA,Price
 3,2026-12-31,AAPL,Apple Inc.,4.5,50.6,Bullish,No,
 4,2026-12-31,MSFT,Microsoft Corporation,4.5,47.6,Bullish,No,
 5,2026-12-31,META,"Meta Platforms, Inc.",4.5,63.1,Bullish,No,
+1,2027-01-01,JNJ,Johnson & Johnson,5.5,43.9,Bullish,No,
+2,2027-01-01,NFLX,"Netflix, Inc.",5.0,50.9,Bullish,No,
+3,2027-01-01,XOM,ExxonMobil Holdings Corporation,5.0,54.5,Bullish,No,
+4,2027-01-01,MSFT,Microsoft Corporation,4.5,47.7,Bullish,No,
+5,2027-01-01,AVGO,Broadcom Inc.,4.5,62.6,Bullish,No,
