@@ -939,3 +939,8 @@ Rank,Run_Date,Symbol,Name,Score,RSI,MACD_Signal,Above_50SMA,Price
 3,2027-01-01,XOM,ExxonMobil Holdings Corporation,5.0,54.5,Bullish,No,
 4,2027-01-01,MSFT,Microsoft Corporation,4.5,47.7,Bullish,No,
 5,2027-01-01,AVGO,Broadcom Inc.,4.5,62.6,Bullish,No,
+1,2027-01-02,CVX,Chevron Corporation,6.5,60.1,Bullish,Yes,215.87
+2,2027-01-02,ABBV,AbbVie Inc.,6.5,52.4,Bullish,Yes,290.78
+3,2027-01-02,AMZN,"Amazon.com, Inc.",6.0,57.9,Bullish,Yes,270.02
+4,2027-01-02,AVGO,Broadcom Inc.,6.0,59.2,Bullish,Yes,386.85
+5,2027-01-02,HON,Honeywell International Inc.,6.0,49.0,Bullish,Yes,227.27

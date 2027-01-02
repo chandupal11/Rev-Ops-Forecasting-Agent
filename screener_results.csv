@@ -1,41 +1,41 @@
 Symbol,Name,Sector,Price,Score,RSI,MACD_Signal,Fresh_MACD_Cross,Above_50SMA,Above_200SMA,Crossed_50SMA_Recently,ADX,From_52W_High_%,From_52W_Low_%,Sub_RSI,Sub_MACD,Sub_MA,Sub_BB,Sub_Volume,Sub_OBV,Sub_ADX,Market_Cap_B,Avg_Volume_M,Run_Date,Run_Time_UTC
-JNJ,Johnson & Johnson,Healthcare,,5.5,43.9,Bullish,No,No,No,No,26.3,,,2.0,1.5,0.0,0.0,0.0,1.0,1.0,618.9,7.8,2027-01-01,01:58
-NFLX,"Netflix, Inc.",Communication Services,,5.0,50.9,Bullish,No,No,No,No,30.2,,,1.5,1.5,0.0,0.0,0.0,1.0,1.0,256.0,41.0,2027-01-01,01:58
-XOM,ExxonMobil Holdings Corporation,Energy,,5.0,54.5,Bullish,No,No,No,No,27.2,,,1.5,1.5,0.0,0.0,0.0,1.0,1.0,667.9,13.5,2027-01-01,01:58
-MSFT,Microsoft Corporation,Technology,,4.5,47.7,Bullish,No,No,No,No,20.9,,,1.5,1.5,0.0,0.0,0.0,1.0,0.5,3396.1,25.3,2027-01-01,01:58
-AVGO,Broadcom Inc.,Technology,,4.5,62.6,Bullish,No,No,No,No,40.8,,,1.0,1.5,0.0,0.0,0.0,1.0,1.0,1850.7,28.7,2027-01-01,01:58
-NVDA,NVIDIA Corporation,Technology,,4.5,43.8,Bullish,No,No,No,No,19.1,,,2.0,1.5,0.0,0.0,0.0,1.0,0.0,3236.4,233.8,2027-01-01,01:58
-AMZN,"Amazon.com, Inc.",Consumer Cyclical,,4.5,60.4,Bullish,No,No,No,No,26.9,,,1.0,1.5,0.0,0.0,0.0,1.0,1.0,2919.8,42.6,2027-01-01,01:58
-V,Visa Inc.,Financial Services,,4.5,61.6,Bullish,No,No,No,No,26.3,,,1.0,1.5,0.0,0.0,0.0,1.0,1.0,809.6,6.4,2027-01-01,01:58
-ABBV,AbbVie Inc.,Healthcare,,4.5,54.5,Bullish,No,No,No,No,22.4,,,1.5,1.5,0.0,0.0,0.0,1.0,0.5,514.0,5.4,2027-01-01,01:58
-JPM,JP Morgan Chase & Co.,Financial Services,,4.5,45.0,Bullish,No,No,No,No,20.8,,,2.0,1.5,0.0,0.0,0.0,1.0,0.0,810.7,7.5,2027-01-01,01:58
-CVX,Chevron Corporation,Energy,,4.5,56.9,Bullish,No,No,No,No,31.1,,,1.0,1.5,0.0,0.0,0.0,1.0,1.0,421.2,7.9,2027-01-01,01:58
-WMT,Walmart Inc.,Consumer Defensive,,4.5,47.8,Bullish,Yes,No,No,No,16.6,,,1.5,2.0,0.0,0.0,0.0,1.0,0.0,975.6,22.5,2027-01-01,01:58
-AAPL,Apple Inc.,Technology,,4.0,46.8,Bullish,No,No,No,No,19.7,,,1.5,1.5,0.0,0.0,0.0,1.0,0.0,4902.1,43.4,2027-01-01,01:58
-MA,Mastercard Incorporated,Financial Services,,4.0,58.6,Bullish,No,No,No,No,23.9,,,1.0,1.5,0.0,0.0,0.0,1.0,0.5,578.1,3.0,2027-01-01,01:58
-GOOG,Alphabet Inc.,Communication Services,,4.0,47.3,Bullish,No,No,No,No,18.7,,,1.5,1.5,0.0,0.0,0.0,1.0,0.0,3413.8,22.6,2027-01-01,01:58
-TSLA,"Tesla, Inc.",Consumer Cyclical,,4.0,52.4,Bullish,No,No,No,No,12.9,,,1.5,1.5,0.0,0.0,0.0,1.0,0.0,1541.5,34.8,2027-01-01,01:58
-BAC,Bank of America Corporation,Financial Services,,4.0,46.1,Bullish,No,No,No,No,21.0,,,1.5,1.5,0.0,0.0,0.0,1.0,0.0,320.8,40.2,2027-01-01,01:58
-UNH,UnitedHealth Group Incorporated,Healthcare,,4.0,45.8,Bullish,No,No,No,No,17.8,,,1.5,1.5,0.0,0.0,0.0,1.0,0.0,313.7,6.4,2027-01-01,01:58
-TXN,Texas Instruments Incorporated,Technology,,4.0,50.3,Bullish,No,No,No,No,17.0,,,1.5,1.5,0.0,0.0,0.0,1.0,0.0,259.2,7.7,2027-01-01,01:58
-HON,Honeywell International Inc.,Industrials,,4.0,56.5,Bullish,No,No,No,No,24.9,,,1.0,1.5,0.0,0.0,0.0,1.0,0.5,72.1,2.6,2027-01-01,01:58
-MRK,"Merck & Company, Inc.",Healthcare,,4.0,45.1,Bullish,No,No,No,No,12.3,,,1.5,1.5,0.0,0.0,0.0,1.0,0.0,338.7,10.2,2027-01-01,01:58
-META,"Meta Platforms, Inc.",Communication Services,,3.5,57.0,Bullish,No,No,No,No,37.1,,,1.0,1.5,0.0,0.0,0.0,1.0,0.0,1797.4,17.6,2027-01-01,01:58
-ADBE,Adobe Inc.,Technology,,3.5,37.7,Bullish,No,No,No,No,22.9,,,2.0,1.5,0.0,0.0,0.0,0.0,0.0,78.7,4.6,2027-01-01,01:58
-AMAT,"Applied Materials, Inc.",Technology,,3.5,40.4,Bullish,No,No,No,No,21.6,,,2.0,1.5,0.0,0.0,0.0,0.0,0.0,225.3,7.7,2027-01-01,01:58
-PG,Procter & Gamble Company (The),Consumer Defensive,,3.5,53.7,Bearish,No,No,No,No,32.4,,,1.5,0.0,0.0,0.0,0.0,1.0,1.0,400.1,9.4,2027-01-01,01:58
-LRCX,Lam Research Corporation,Technology,,3.5,41.1,Bullish,No,No,No,No,17.0,,,2.0,1.5,0.0,0.0,0.0,0.0,0.0,215.2,12.1,2027-01-01,01:58
-FTNT,"Fortinet, Inc.",Technology,,3.5,77.7,Bullish,No,No,No,No,67.8,,,0.0,1.5,0.0,0.0,0.0,1.0,1.0,157.0,5.6,2027-01-01,01:58
-BRK-B,Berkshire Hathaway Inc. New,Financial Services,,3.5,66.4,Bullish,No,No,No,No,33.1,,,0.0,1.5,0.0,0.0,0.0,1.0,1.0,1247.1,4.9,2027-01-01,01:58
-PANW,"Palo Alto Networks, Inc.",Technology,,3.5,76.1,Bullish,No,No,No,No,50.5,,,0.0,1.5,0.0,0.0,0.0,1.0,1.0,422.1,7.1,2027-01-01,01:58
-GOOGL,Alphabet Inc.,Communication Services,,3.0,47.4,Bullish,No,No,No,No,18.4,,,1.5,1.5,0.0,0.0,0.0,0.0,0.0,3457.7,34.4,2027-01-01,01:58
-MRVL,"Marvell Technology, Inc.",Technology,,3.0,47.9,Bullish,No,No,No,No,16.3,,,1.5,1.5,0.0,0.0,0.0,0.0,0.0,139.9,26.5,2027-01-01,01:58
-AMD,"Advanced Micro Devices, Inc.",Technology,,3.0,50.3,Bullish,No,No,No,No,17.2,,,1.5,1.5,0.0,0.0,0.0,0.0,0.0,771.9,29.7,2027-01-01,01:58
-QCOM,QUALCOMM Incorporated,Technology,,3.0,47.6,Bullish,No,No,No,No,15.5,,,1.5,1.5,0.0,0.0,0.0,0.0,0.0,169.4,11.7,2027-01-01,01:58
-HD,"Home Depot, Inc. (The)",Consumer Cyclical,,3.0,36.4,Bearish,No,No,No,No,40.0,,,2.0,0.0,0.0,0.0,0.0,1.0,0.0,319.2,4.7,2027-01-01,01:58
-KLAC,KLA Corporation,Technology,,3.0,45.3,Bullish,No,No,No,No,11.8,,,1.5,1.5,0.0,0.0,0.0,0.0,0.0,174.9,12.1,2027-01-01,01:58
-COST,Costco Wholesale Corporation,Consumer Defensive,,2.5,52.0,Bearish,No,No,No,No,16.0,,,1.5,0.0,0.0,0.0,0.0,1.0,0.0,466.6,2.3,2027-01-01,01:58
-CDNS,"Cadence Design Systems, Inc.",Technology,,2.0,36.1,Bearish,No,No,No,No,33.7,,,2.0,0.0,0.0,0.0,0.0,0.0,0.0,73.6,2.3,2027-01-01,01:58
-MU,"Micron Technology, Inc.",Technology,,2.0,43.3,Bearish,No,No,No,No,20.7,,,2.0,0.0,0.0,0.0,0.0,0.0,0.0,768.9,33.6,2027-01-01,01:58
-SNPS,"Synopsys, Inc.",Technology,,2.0,41.8,Bearish,No,No,No,No,29.3,,,2.0,0.0,0.0,0.0,0.0,0.0,0.0,77.1,2.2,2027-01-01,01:58
-LLY,Eli Lilly and Company,Healthcare,,1.5,45.5,Bearish,No,No,No,No,20.2,,,1.5,0.0,0.0,0.0,0.0,0.0,0.0,1181.8,2.8,2027-01-01,01:58
+CVX,Chevron Corporation,Energy,215.87,6.5,60.1,Bullish,No,Yes,Yes,Yes,32.7,,,1.0,1.5,2.0,0.0,0.0,1.0,1.0,421.2,8.0,2027-01-02,02:04
+ABBV,AbbVie Inc.,Healthcare,290.78,6.5,52.4,Bullish,No,Yes,Yes,Yes,21.2,,,1.5,1.5,2.0,0.0,0.0,1.0,0.5,514.0,5.4,2027-01-02,02:04
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,270.02,6.0,57.9,Bullish,No,Yes,Yes,No,25.8,,,1.0,1.5,1.5,0.0,0.0,1.0,1.0,2919.8,42.5,2027-01-02,02:04
+AVGO,Broadcom Inc.,Technology,386.85,6.0,59.2,Bullish,No,Yes,Yes,No,39.9,,,1.0,1.5,1.5,0.0,0.0,1.0,1.0,1850.7,28.6,2027-01-02,02:04
+HON,Honeywell International Inc.,Industrials,227.27,6.0,49.0,Bullish,No,Yes,Yes,No,23.6,,,1.5,1.5,1.5,0.5,0.0,1.0,0.0,72.1,2.6,2027-01-02,02:04
+JNJ,Johnson & Johnson,Healthcare,257.09,6.0,42.6,Bullish,No,No,Yes,No,24.8,,,2.0,1.5,0.5,0.5,0.0,1.0,0.5,618.9,7.7,2027-01-02,02:04
+BRK-B,Berkshire Hathaway Inc. New,Financial Services,587.01,6.0,60.9,Bullish,No,Yes,Yes,No,30.5,,,1.0,1.5,1.5,0.0,0.0,1.0,1.0,1247.1,4.9,2027-01-02,02:04
+PG,Procter & Gamble Company (The),Consumer Defensive,172.63,5.75,49.7,Bearish,No,Yes,Yes,No,29.0,,,1.5,0.0,1.5,0.75,0.0,1.0,1.0,400.1,9.4,2027-01-02,02:04
+MA,Mastercard Incorporated,Financial Services,663.6,5.5,50.7,Bullish,No,Yes,Yes,No,24.5,,,1.5,1.5,1.5,0.0,0.0,1.0,0.0,578.1,3.0,2027-01-02,02:04
+TSLA,"Tesla, Inc.",Consumer Cyclical,389.99,5.5,53.5,Bullish,No,Yes,Yes,No,13.3,,,1.5,1.5,1.5,0.0,0.0,1.0,0.0,1541.5,34.7,2027-01-02,02:04
+AAPL,Apple Inc.,Technology,337.33,5.5,44.1,Bullish,No,No,Yes,No,20.6,,,2.0,1.5,0.5,0.5,0.0,1.0,0.0,4902.1,43.2,2027-01-02,02:04
+V,Visa Inc.,Financial Services,434.24,5.5,52.6,Bullish,No,Yes,Yes,No,25.9,,,1.5,1.5,1.5,0.0,0.0,1.0,0.0,809.6,6.4,2027-01-02,02:04
+FTNT,"Fortinet, Inc.",Technology,213.67,5.0,76.3,Bullish,No,Yes,Yes,No,67.0,,,0.0,1.5,1.5,0.0,0.0,1.0,1.0,157.0,5.6,2027-01-02,02:04
+XOM,ExxonMobil Holdings Corporation,Energy,163.73,5.0,57.8,Bullish,No,No,Yes,No,28.9,,,1.0,1.5,0.5,0.0,0.0,1.0,1.0,667.9,13.7,2027-01-02,02:04
+PANW,"Palo Alto Networks, Inc.",Technology,514.17,5.0,71.5,Bullish,No,Yes,Yes,No,48.6,,,0.0,1.5,1.5,0.0,0.0,1.0,1.0,422.1,7.1,2027-01-02,02:04
+NFLX,"Netflix, Inc.",Communication Services,62.34,5.0,51.1,Bullish,No,Yes,No,No,30.6,,,1.5,1.5,1.0,0.0,0.0,1.0,0.0,256.0,40.7,2027-01-02,02:04
+WMT,Walmart Inc.,Consumer Defensive,123.21,5.0,47.4,Bullish,Yes,No,Yes,No,16.4,,,1.5,2.0,0.5,0.0,0.0,1.0,0.0,975.6,22.3,2027-01-02,02:04
+MRK,"Merck & Company, Inc.",Healthcare,137.39,5.0,45.7,Bullish,No,No,Yes,No,11.5,,,1.5,1.5,0.5,0.5,0.0,1.0,0.0,338.7,10.2,2027-01-02,02:04
+BAC,Bank of America Corporation,Financial Services,46.49,4.5,44.5,Bullish,No,No,No,No,22.1,,,2.0,1.5,0.0,0.0,0.0,1.0,0.0,320.8,39.6,2027-01-02,02:04
+NVDA,NVIDIA Corporation,Technology,134.85,4.5,42.6,Bullish,No,No,No,No,18.8,,,2.0,1.5,0.0,0.0,0.0,1.0,0.0,3236.4,234.5,2027-01-02,02:04
+MSFT,Microsoft Corporation,Technology,457.31,4.5,45.2,Bullish,No,No,Yes,No,20.0,,,1.5,1.5,0.5,0.0,0.0,1.0,0.0,3396.1,25.3,2027-01-02,02:04
+JPM,JP Morgan Chase & Co.,Financial Services,305.29,4.5,41.9,Bullish,No,No,No,No,22.3,,,2.0,1.5,0.0,0.0,0.0,1.0,0.0,810.7,7.5,2027-01-02,02:04
+TXN,Texas Instruments Incorporated,Technology,283.62,4.5,48.5,Bullish,No,No,Yes,No,17.2,,,1.5,1.5,0.5,0.0,0.0,1.0,0.0,259.2,7.7,2027-01-02,02:04
+AMAT,"Applied Materials, Inc.",Technology,286.24,4.25,39.2,Bullish,No,No,No,No,21.8,,,2.0,1.5,0.0,0.75,0.0,0.0,0.0,225.3,7.7,2027-01-02,02:04
+LRCX,Lam Research Corporation,Technology,172.29,4.25,39.6,Bullish,No,No,No,No,17.4,,,2.0,1.5,0.0,0.75,0.0,0.0,0.0,215.2,12.1,2027-01-02,02:04
+UNH,UnitedHealth Group Incorporated,Healthcare,350.1,4.0,46.4,Bullish,No,No,No,No,17.4,,,1.5,1.5,0.0,0.0,0.0,1.0,0.0,313.7,6.4,2027-01-02,02:04
+META,"Meta Platforms, Inc.",Communication Services,703.13,4.0,56.3,Bullish,No,Yes,Yes,No,37.4,,,1.0,1.5,1.5,0.0,0.0,0.0,0.0,1797.4,17.6,2027-01-02,02:04
+GOOG,Alphabet Inc.,Communication Services,277.68,4.0,46.7,Bullish,No,No,No,No,18.4,,,1.5,1.5,0.0,0.0,0.0,1.0,0.0,3413.8,22.5,2027-01-02,02:04
+ADBE,Adobe Inc.,Technology,202.2,4.0,38.2,Bullish,No,No,No,No,22.9,,,2.0,1.5,0.0,0.5,0.0,0.0,0.0,78.7,4.6,2027-01-02,02:04
+COST,Costco Wholesale Corporation,Consumer Defensive,1051.37,4.0,51.0,Bearish,No,Yes,Yes,No,16.7,,,1.5,0.0,1.5,0.0,0.0,1.0,0.0,466.6,2.3,2027-01-02,02:04
+AMD,"Advanced Micro Devices, Inc.",Technology,466.37,3.5,48.9,Bullish,No,No,Yes,No,17.9,,,1.5,1.5,0.5,0.0,0.0,0.0,0.0,771.9,29.6,2027-01-02,02:04
+QCOM,QUALCOMM Incorporated,Technology,158.28,3.5,45.8,Bullish,No,No,No,No,16.5,,,1.5,1.5,0.0,0.5,0.0,0.0,0.0,169.4,11.6,2027-01-02,02:04
+MRVL,"Marvell Technology, Inc.",Technology,155.54,3.5,46.4,Bullish,No,No,No,No,16.6,,,1.5,1.5,0.0,0.5,0.0,0.0,0.0,139.9,26.4,2027-01-02,02:04
+HD,"Home Depot, Inc. (The)",Consumer Cyclical,319.86,3.25,32.8,Bearish,No,No,No,No,41.2,,,2.0,0.0,0.5,0.75,0.0,0.0,0.0,319.2,4.6,2027-01-02,02:04
+GOOGL,Alphabet Inc.,Communication Services,281.25,3.0,46.7,Bullish,No,No,No,No,18.2,,,1.5,1.5,0.0,0.0,0.0,0.0,0.0,3457.7,34.2,2027-01-02,02:04
+LLY,Eli Lilly and Company,Healthcare,1326.73,3.0,42.4,Bearish,No,No,Yes,No,22.0,,,2.0,0.0,0.5,0.5,0.0,0.0,0.0,1181.8,2.8,2027-01-02,02:04
+CDNS,"Cadence Design Systems, Inc.",Technology,268.19,2.75,34.7,Bearish,No,No,No,No,33.4,,,2.0,0.0,0.0,0.75,0.0,0.0,0.0,73.6,2.3,2027-01-02,02:04
+KLAC,KLA Corporation,Technology,134.24,2.75,43.2,Bearish,No,No,No,No,12.7,,,2.0,0.0,0.0,0.75,0.0,0.0,0.0,174.9,12.1,2027-01-02,02:04
+MU,"Micron Technology, Inc.",Technology,680.03,2.75,41.5,Bearish,No,No,No,No,21.2,,,2.0,0.0,0.0,0.75,0.0,0.0,0.0,768.9,33.3,2027-01-02,02:04
+SNPS,"Synopsys, Inc.",Technology,405.27,2.75,40.1,Bearish,No,No,No,No,28.7,,,2.0,0.0,0.0,0.75,0.0,0.0,0.0,77.1,2.1,2027-01-02,02:04
